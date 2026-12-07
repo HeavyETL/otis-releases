@@ -3,13 +3,13 @@
     <channel>
         <title>Otis</title>
         <item>
-            <title>0.0.0</title>
-            <pubDate>Tue, 08 Sep 2026 17:05:04 -0400</pubDate>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>0.0.0</sparkle:shortVersionString>
+            <title>0.0.1</title>
+            <pubDate>Mon, 07 Dec 2026 18:02:18 -0500</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>0.0.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/HeavyETL/otis-releases/releases/download/v0.0.0/Otis-0.0.0-macos-arm64.dmg" length="19041186" type="application/octet-stream" sparkle:edSignature="kV9bRC4YbHbqR3hxL/NinOyPyMklNkWwyxR8gZxQ1ei6m5IbjhOPKJySkOPwAbt6K1loxWyUv8vzVjmVvgbiCg=="/>
+            <enclosure url="https://github.com/HeavyETL/otis-releases/releases/download/v0.0.1/Otis-0.0.1-macos-arm64.dmg" length="14397835" type="application/octet-stream" sparkle:edSignature="rzDQsMKmTq79q5G4a2DFlfHQbQosCQNAOd4nH2CIjoxy+9plzrsSddDsEKyV8q3KMCTd5Wj8jgUWnJS5RakkCQ=="/>
         </item>
     </channel>
 </rss>
